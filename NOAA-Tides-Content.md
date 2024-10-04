@@ -15,7 +15,7 @@ Currently tide content is only supported on 4.2″ displays (M2 4.2″, M3 4.2�
 
 ## Configuration
 
-To configure a tag to display the NOAA tide content cick on the tag's content screen in the AP's 
+To configure a tag to display the NOAA tide content click on the tag's content screen in the AP's 
 tag tab and select "NOAA Tide Prediction".
 
 ![tide_drop_down](https://github.com/user-attachments/assets/abaf5003-bec6-429d-a6e9-e81a25d457cf)
