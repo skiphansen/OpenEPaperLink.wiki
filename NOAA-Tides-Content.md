@@ -9,6 +9,10 @@ of available stations.
 
 ![san_pedro_tides](https://github.com/user-attachments/assets/55cf3095-2b5d-45f5-b66d-9ecea32575ad)
 
+## Availability
+
+Currently tide content is only supported on 4.2″ displays (M2 4.2″, M3 4.2″, Chroma42, and Gicisky BLE EPD BWR 4.2″).
+
 ## Configuration
 
 To configure a tag to display the NOAA tide content cick on the tag's content screen in the AP's 
@@ -32,4 +36,5 @@ The title for the page can now be modified if desired.
 Finally save the configuration.
 
 ![tide_station_save](https://github.com/user-attachments/assets/dc966431-d92f-4161-a369-4d6ed5157512)
+
 
