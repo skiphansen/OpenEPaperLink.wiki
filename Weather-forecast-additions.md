@@ -37,7 +37,7 @@ For example:
 
 ![kay](https://github.com/user-attachments/assets/915546a7-8417-47a4-b2e8-401c053b47d5)
 
-## Configuration
+## Configurating Additional Content
 
 To add additional content simply select the desired additional content from the dropdown box.
 
