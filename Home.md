@@ -1,5 +1,7 @@
 This Wiki documents features in Beta releases of OpenEPaperLink firmware provided in this repo.
 
+Installation instructions are [here](https://github.com/skiphansen/OpenEPaperLink/wiki/Installing-New-Content-Beta).
+
 ## Custom AP generated content
 - [Tides](NOAA-Tides-Content)
 - [Adafruit Quotes](Adafruit-Quote-Content)
