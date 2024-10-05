@@ -31,6 +31,17 @@ Some common ones are:
 
 ## Additional Content
 
+Additional content can be optionally added to the weather forecast on larger displays.  When additional content is added a condensed version of the weather forecast displayed at the top of the screen and the additional content is displayed below it.
+
+For example:
+
+![kay](https://github.com/user-attachments/assets/915546a7-8417-47a4-b2e8-401c053b47d5)
+
+## Configuration
+
+To add additional content simply select the desired additional content from the dropdown box.
+
+Currently the only choice is "Quotes from Adafruit" but other options are planned.
 
 ![weather_forecast_additional_content](https://github.com/user-attachments/assets/b85e1dd3-b762-48cd-acb5-94a1352282f8)
 
