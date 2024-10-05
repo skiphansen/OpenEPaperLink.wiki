@@ -3,7 +3,7 @@
 ## Updating ESP32-S3 Firmware
 
 If you are already running a beta release from this repo you can simply navigate to the
-firmware update page and click "Update Now!", otherwise update the ESP32-C6 first (see below)
+firmware update page and click "Update Now!", otherwise update the ESP32-C6 first [see below](https://github.com/skiphansen/OpenEPaperLink/wiki/Installing-New-Content-Beta#install-esp32-c6-beta-firmware)
 and then update.
 
 ![new_content_update_now](https://github.com/user-attachments/assets/5a598315-d279-4a98-a156-1f995e1ee4ce)
