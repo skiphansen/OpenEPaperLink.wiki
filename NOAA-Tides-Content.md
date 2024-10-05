@@ -1,17 +1,17 @@
 ## Overview 
 
-This content type displays current tide information level from the National 
+![san_pedro_tides](https://github.com/user-attachments/assets/55cf3095-2b5d-45f5-b66d-9ecea32575ad)
+
+This content type displays current level tide information from the National 
 Oceanic and Atmospheric Administration (NOAA) API.
 
 NOAA provides data for from select locations in the US and territories.  See 
 the NOAA [website](https://tidesandcurrents.noaa.gov/stations.html) for a list
 of available stations.
 
-![san_pedro_tides](https://github.com/user-attachments/assets/55cf3095-2b5d-45f5-b66d-9ecea32575ad)
-
 ## Availability
 
-Currently tide content is only supported on 4.2″ displays (M2 4.2″, M3 4.2″, Chroma42, and Gicisky BLE EPD BWR 4.2″).
+Currently tide content is only supported on 4.2" displays (M2 4.2", M3 4.2", Chroma42, and Gicisky BLE EPD BWR 4.2").
 
 ## Configuration
 
@@ -36,5 +36,3 @@ The title for the page can now be modified if desired.
 Finally save the configuration.
 
 ![tide_station_save](https://github.com/user-attachments/assets/dc966431-d92f-4161-a369-4d6ed5157512)
-
-
