@@ -6,7 +6,7 @@ Timestamps can be enable if desired.
 
 ## Timestamp format
 
-By default the month, day, hour and minute when the forecast was updated is display with no additional annotation.
+By default the month, day, hour and minute when the forecast was updated is displayed with no additional annotation.
 This can be changed in the AP's Settings page if desired.  For example a label and be added before the time and
 the timestamp might be the day of week instead of the month and day.
 
