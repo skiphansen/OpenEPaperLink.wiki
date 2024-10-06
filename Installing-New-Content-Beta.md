@@ -20,7 +20,6 @@ and then confirm the update.
 and save it to the root of the AP.
 5. Deselect the "download latest version" option on the update page.
 6. Update the ESP-C6.
-6. Update the ESP-S3 and filesystem.
 
 ## Update the Yellow (aka Mini V3) or Mini V4 AP to the latest release
 
