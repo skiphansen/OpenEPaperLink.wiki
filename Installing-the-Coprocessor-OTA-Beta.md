@@ -38,6 +38,11 @@ Confirm the update.
 
 ![confirm_fs_update](https://github.com/user-attachments/assets/4d462f8c-2d99-49a9-9f42-469025b68b3f)
 
+Reload the page after the update finishes.
+
+![reload_after_fs_update](https://github.com/user-attachments/assets/8d9396a9-aebf-454b-803a-29903e0a7b68)
+
+
 ## Navigate to the AP settings page and **clear your browser's cache and REFRESH** the page.
 
 
