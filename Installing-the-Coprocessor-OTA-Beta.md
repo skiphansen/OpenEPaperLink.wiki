@@ -10,14 +10,16 @@ Here is the procedure for installing the coprocessor OTA Beta
 
 ## Start from the the current release
 
-![stock_2_7_5](https://github.com/user-attachments/assets/b35a54c4-4080-4a84-bc00-363e57b7a151)
+![stock_2_7_5](https://github.com/user-attachments/assets/d079cc32-7ee0-4600-b613-3e845d8566c3)
 
 ## Change the update Repo to "skiphansen/OpenEPaperLink"
-![change_repo1](https://github.com/user-attachments/assets/190b4a9e-bfc2-4164-b096-87f4fb1172b5)
+
+![change_repo1](https://github.com/user-attachments/assets/bccaed6e-7344-4043-8d04-f44f946908ba)
 
 Confirm the correct environment is selected and click "Confirm"
 
-![confirm_repo_change](https://github.com/user-attachments/assets/18debe42-eaf2-4193-9cf6-41eedc1c78d5)
+![confirm_repo_change](https://github.com/user-attachments/assets/b2054dea-d197-4914-9f06-cb3a5350ac02)
+
 
 ## Update the ESP-S3.
 
