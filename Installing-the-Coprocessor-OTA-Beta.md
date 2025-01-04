@@ -35,6 +35,11 @@ Reboot
 
 ## Navigate to the AP settings page and **clear your browser's cache and REFRESH** the page.
 
+## Update the C6 or H2 firmware.
+
+![update_h2](https://github.com/user-attachments/assets/ec28ba2c-9da4-46fc-91fd-8ee12b11e82a)
+
+![h2_updated](https://github.com/user-attachments/assets/307d5add-9c48-4bb1-8460-1baafba4dc25)
 
 ## You are **DONE**
 
