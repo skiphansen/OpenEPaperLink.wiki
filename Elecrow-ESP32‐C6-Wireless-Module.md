@@ -1,10 +1,10 @@
 ## J9 Pin Wireless module connector
 | Pin | ESP-C6 | ESP32-S2 | Signal | Notes |
 | - | - | - | - | - |
-| 1 | U1RXD | GPIO1/TXD2 || C6_RXD | C6 <- S3 <br>primary UART |
-| 2 | GPIO0 | GPIO10/ || when ESP-S3's IO45 is low |
-| 3 | GPIO1  | GPIO9 || when ESP-S3's IO45 is low |
-| 4 | GPIO2  | GPIO3 || when ESP-S3's IO45 is low |
+| 1 | U1RXD | GPIO1/TXD2 | C6_RXD | C6 <- S3 <br>primary UART |
+| 2 | GPIO0 | GPIO10/ | when ESP-S3's IO45 is low |
+| 3 | GPIO1  | GPIO9 | when ESP-S3's IO45 is low |
+| 4 | GPIO2  | GPIO3 | when ESP-S3's IO45 is low |
 | 5 | 3v3 | 3v3 ||
 | 6 | GND | GND ||
 | 7 | n/c | 5V||
@@ -30,3 +30,4 @@ GPIO4
 GPIO16/U0TXD
 
 GPIO17/U0RXD
+
