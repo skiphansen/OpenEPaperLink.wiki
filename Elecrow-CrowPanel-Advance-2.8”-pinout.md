@@ -1,3 +1,6 @@
+
+See Elecrow [Wiki](https://www.elecrow.com/wiki/CrowPanel_Advance_2.8-HMI_ESP32_AI_Display.html) for more information.
+
 | GPIO | Signal | Usage |
 | - | - | -|
 | IO0 | IO0_BOOT_BUSY | |
