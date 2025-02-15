@@ -30,6 +30,8 @@
 | IO40 | IO40_TFT_CS | |
 | IO41 | IO41_TFT_RS | |
 | IO42 | IO42_TFT_SCK | |
+| IO43 | TXD0 | USB serial port via CH340K|
+| IO44 | RXD0 |USB serial port via CH340K|
 | IO45 | IO45_SPISW_ITCHNG | IO6 function select |
 | IO46 | IO46_W_CS |  Radio adapter J8.5 |
 | IO47 | IO47_TP_INT | touch controller interrupt |
