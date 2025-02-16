@@ -37,7 +37,7 @@ See the Elecrow [Wiki](https://www.elecrow.com/wiki/CrowPanel_Advance_2.8-HMI_ES
 | IO36 | n/c | |
 | IO37 | n/c | |
 | IO38 | IO38_LED_BK | LCD backlight, active high |
-| IO39 | IO39_TFT_SDA | |
+| IO39 | IO39_TFT_SDA | aka SPI MOSI |
 | IO40 | IO40_TFT_CS | |
 | IO41 | IO41_TFT_RS | |
 | IO42 | IO42_TFT_SCK | |
