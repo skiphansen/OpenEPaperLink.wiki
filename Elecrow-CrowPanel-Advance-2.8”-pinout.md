@@ -1,6 +1,14 @@
+## Summary
 
-See Elecrow [Wiki](https://www.elecrow.com/wiki/CrowPanel_Advance_2.8-HMI_ESP32_AI_Display.html) for more information.
+ESP32: ESP32-S3-WROOM-1-N16R8 
 
+Display: 320x240 IPS, ST7789 controller
+
+Cap touch controller: GT911
+
+See the Elecrow [Wiki](https://www.elecrow.com/wiki/CrowPanel_Advance_2.8-HMI_ESP32_AI_Display.html) for more information.
+
+## Pinout
 | GPIO | Signal | Usage |
 | - | - | -|
 | IO0 | IO0_BOOT_BUSY | |
@@ -39,4 +47,5 @@ See Elecrow [Wiki](https://www.elecrow.com/wiki/CrowPanel_Advance_2.8-HMI_ESP32_
 | IO46 | IO46_W_CS |  Radio adapter J8.5 |
 | IO47 | IO47_TP_INT | touch controller interrupt |
 | IO48 | IO48_TP_RST | touch controller reset |
+
 
