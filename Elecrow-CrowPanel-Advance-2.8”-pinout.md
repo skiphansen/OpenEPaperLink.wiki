@@ -4,7 +4,7 @@ ESP32: ESP32-S3-WROOM-1-N16R8
 
 Display: 320x240 IPS, ST7789 controller
 
-Cap touch controller: GT911
+Cap touch controller: FT5663U
 
 See the Elecrow [Wiki](https://www.elecrow.com/wiki/CrowPanel_Advance_2.8-HMI_ESP32_AI_Display.html) for more information.
 
@@ -25,15 +25,15 @@ See the Elecrow [Wiki](https://www.elecrow.com/wiki/CrowPanel_Advance_2.8-HMI_ES
 | IO11 | IO11_I2S_LRCLK | |
 | IO12 | IO12_I2S_SDIN | |
 | IO13 | IO13_I2S_BCLK | |
-| IO14 | IO14_MUTE | mute input on ns4268 |
+| IO14 | IO14_MUTE | mute input on ns4268 speaker amplifier |
 | IO15 | IO15_SDA | I2C to touch controller and radio module |
 | IO16 | IO16_SCL | I2C to touch controller and radio module |
 | IO17 | ESP_TXD1 | UART1 J6.2|
 | IO18 | ESP_RXD1 | UART1 J6.1|
 | IO19 | ESP_D- | USB OTG D-|
 | IO20 | ESP_D+ | USB OTG D+|
-| IO21 | IO21_SHUT | Shut input on ns4268 |
-| IO35 | nc/ | |
+| IO21 | IO21_SHUT | Shut input on ns4268 speaker amplifier |
+| IO35 | n/c | |
 | IO36 | n/c | |
 | IO37 | n/c | |
 | IO38 | IO38_LED_BK | LCD backlight, active high |
