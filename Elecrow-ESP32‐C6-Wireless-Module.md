@@ -1,33 +1,35 @@
 ## J9 Pin Wireless module connector
-| Pin | ESP-C6 | ESP32-S2 | Signal | Notes |
-| - | - | - | - | - |
-| 1 | U1RXD | GPIO1/TXD2 | C6_RXD | C6 <- S3 <br>primary UART |
-| 2 | GPIO0 | GPIO10/ | when ESP-S3's IO45 is low |
-| 3 | GPIO1  | GPIO9 | when ESP-S3's IO45 is low |
-| 4 | GPIO2  | GPIO3 | when ESP-S3's IO45 is low |
-| 5 | 3v3 | 3v3 ||
-| 6 | GND | GND ||
-| 7 | n/c | 5V||
+| Pin | ESP-C6 | ESP32-S2 | OEPL Define | Signal | Usage | Notes |
+| - | - | - | - | - | - | - |
+| 1 | U0RXD | GPIO1/RXD2 | FLASHER_DEBUG_RXD| C6_RXD0 | Flashing and logging<br>C6 <- S3 ||
+| 2 | GPIO0/RXD1 | GPIO10/TXD1 | FLASHER_AP_RXD |C6_RXD1 | AP serial protocol<br>C6 <- S3 | 1 |
+| 3 | GPIO1/TXD1  | GPIO9/RXD1 | FLASHER_AP_TXD | C6_TXD1 | AP serial protocol<br>C6 -> S3 | 1 |
+| 4 | GPIO2/BOOT  | GPIO3 | FLASHER_DEBUG_PROG |C6_Boot  | C6 OTA |3 |
+| 5 | 3v3 | 3v3 | |3v3 |
+| 6 | GND | GND | |GND |
+| 7 | n/c | 5V| |5V|
 
 ## J8 Pin Wireless module connector
 
-| Pin | ESP-C6 | ESP32-S2 | Signal | Notes |
-| - | - | - | - | - |
-| 1 | U1TXD | GPIO2/RXD2 |C6_TXD| C6 -> S3 <br>primary UART |
-| 2 | GPIO23 | GPIO16/SCL ||
-| 3 | GPIO22 | GPIO15/SDA ||
+| Pin | ESP-C6 | ESP32-S2 | OEPL Define | Signal | Usage | Notes |
+| - | - | - | - | - | - | - |
+| 1 | U0TXD | GPIO2/RXD2 |FLASHER_DEBUG_TXD|C6_TXD0| Flashing and logging<br>C6 -> S3||
+| 2 | GPIO23 | GPIO16/SCL | | | 2|
+| 3 | GPIO22 | GPIO15/SDA | | | 2|
 | 4 | GPIO21 | n/c ||
-| 5 | GPIO20 | GPIO46/CS || when ESP-S3's IO45 is low |
-| 6 | GPIO19 | GPIO0/BOOT ||
+| 5 | GPIO20/Reset | GPIO46 | FLASHER_AP_RESET|  C6_RESET | C6 OTA | 1,4 |
+| 6 | GPIO19 | GPIO0/BOOT | |  ESP32-S3 boot button |
 | 7 | GPIO18 | n/c | |
 
-## GPIO accessible via Pads on bottom of PCB
 
-GPIO3
+**Notes:**
+1. Only when GPIO45 is low, otherwise connected to the I2C microphone.
+2. The I2C bus is shared with touch controller so it must remain I2C when the touch screen is being used.
+3. When a jumper is added to Boot switch.
+4. When a jumper is added to Reset switch.
 
-GPIO4
+## Other GPIOs accessible via Pads on bottom of PCB
 
-GPIO16/U0TXD
+GPIO3, GPIO4, GPIO16, GPIO17
 
-GPIO17/U0RXD
 
