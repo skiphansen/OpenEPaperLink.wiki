@@ -4,7 +4,7 @@
 | 1 | U0RXD | GPIO1/RXD2 | FLASHER_DEBUG_RXD| C6_RXD0 | Flashing and logging<br>C6 <- S3 ||
 | 2 | GPIO0/RXD1 | GPIO10/TXD1 | FLASHER_AP_RXD |C6_RXD1 | AP serial protocol<br>C6 <- S3 | 1 |
 | 3 | GPIO1/TXD1  | GPIO9/RXD1 | FLASHER_AP_TXD | C6_TXD1 | AP serial protocol<br>C6 -> S3 | 1 |
-| 4 | GPIO2/BOOT  | GPIO3 | FLASHER_DEBUG_PROG |C6_Boot  | C6 OTA |3 |
+| 4 | GPIO2/BOOT  | GPIO3 | FLASHER_DEBUG_PROG |C6_Boot  | Used to enter C6 OTA mode |3 |
 | 5 | 3v3 | 3v3 | |3v3 |
 | 6 | GND | GND | |GND |
 | 7 | n/c | 5V| |5V|
@@ -17,7 +17,7 @@
 | 2 | GPIO23 | GPIO16/SCL | | | 2|
 | 3 | GPIO22 | GPIO15/SDA | | | 2|
 | 4 | GPIO21 | n/c ||
-| 5 | GPIO20/Reset | GPIO46 | FLASHER_AP_RESET|  C6_RESET | C6 OTA | 1,4 |
+| 5 | GPIO20/Reset | GPIO46 | FLASHER_AP_RESET|  C6_RESET | Used to enter C6 OTA mode | 1,4 |
 | 6 | GPIO19 | GPIO0/BOOT | |  ESP32-S3 boot button |
 | 7 | GPIO18 | n/c | |
 
