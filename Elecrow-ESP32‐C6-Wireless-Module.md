@@ -25,8 +25,8 @@
 **Notes:**
 1. Only when GPIO45 is low, otherwise connected to the I2C microphone.
 2. The I2C bus is shared with touch controller so it must remain I2C when the touch screen is being used.
-3. When a jumper is added to Boot switch.
-4. When a jumper is added to Reset switch.
+3. A jumper needs to be added between C6_GPIO2 and the Boot switch to make this connection.
+4. A jumper needs to be added between C6_GPIO20 and the Reset switch to make this connection.
 
 ## Other GPIOs accessible via Pads on bottom of PCB
 
