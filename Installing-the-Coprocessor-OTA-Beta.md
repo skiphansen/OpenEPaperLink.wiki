@@ -1,5 +1,10 @@
 ## Installing the coprocessor OTA Beta
 
+> [!Note]
+> **The Coprocessor OTA Beta was incorporated in release 2.81 (March 27, 2025) so this information is now obsolete.**
+>
+> This page has been retained as a historical reference.
+
 1. Start from the the current (2.75) release 
 2. Change the Repo to "SkipHansen/OpenEPaperLink"
 3. Update the ESP-S3 and filesystem.
