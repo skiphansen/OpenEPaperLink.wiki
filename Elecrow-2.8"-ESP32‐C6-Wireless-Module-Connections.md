@@ -34,4 +34,25 @@
 
 GPIO3, GPIO4, GPIO16, GPIO17
 
+## C6 Debug Serial port Connection
+
+Connecting a serial port to the Chroma is very handy for development 
+but it is not needed if you just want to flash custom firmware.
+
+The serial port's baudrate is 115200, 8 data bits and no parity.
+ 
+A serial interface compatible with 3v logic levels is required, a 5V
+cable **MAY** cause problems, RS232 levels **WILL** probably **destroy** the C6 module.
+
+An a FTDI [TTL-232R-3V3](https://www.digikey.com/product-detail/en/ftdi-future-technology-devices-international-ltd/TTL-232R-3V3/768-1015-ND/1836393) is
+one example, while somewhat expensive it works flawlessly on many operating
+systems and supports a wide range of baudrates.
+
+|Pin | Signal | FTDI |
+|-|-|-|
+|J9.6 | GND | Black |
+|J8.1 | Flashing and logging S6 -> S3 (& PC) | Yellow |
+|J9.1 | Flashing and logging S3 -> C6 | |
+
+
 
