@@ -33,6 +33,10 @@ The preferred language and units can be selected in the same way as open-metro.
 
 
 ## Beta OWM firmware installation summary
+
+> [!IMPORTANT] 
+> Although it is not absolutely necessary it is always a good idea to backup your AP's configuration before updating the AP's firmware!
+
 1. On the AP's Firmware Updates page change the update Repo name to "skiphansen/OpenEPaperLink" and click change.
 2. Click confirm repo change.
 3. Click update now.
