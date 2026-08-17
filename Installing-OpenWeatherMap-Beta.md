@@ -25,6 +25,11 @@ The preferred language and units can be selected in the same way as open-metro.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a369f6de-06bc-40f8-95a8-dbbfd61dfe6b" />
 
+
+## Credits
+
+The OWM code is derived from Lmarzen's excellent [esp32-weather-epd](https://github.com/lmarzen/esp32-weather-epd/tree/main) project.
+
 ## Requirements
 
 1. An AP based on an ESP32-S3 with a minimum of 16MB flash and 8MB RAM.
