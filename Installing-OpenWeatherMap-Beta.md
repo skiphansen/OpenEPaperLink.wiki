@@ -32,10 +32,15 @@ The OWM code is derived from Lmarzen's excellent [esp32-weather-epd](https://git
 
 ## Requirements
 
+>[!IMPORTANT]
+>The OpenWeatherMap (OWM) weather forecast content uses the "One Call" which is 
+>only included in the "One Call by Call" subscription. <br>
+> If you have an older API key it **WON'T WORK**<br>
+> See [[Installing-OpenWeatherMap-Beta#openweathermap-api-key]]
+
 1. An AP based on an ESP32-S3 with a minimum of 16MB flash and 8MB RAM.
 2. One ore more tags with a screen resolution of 400 x 300 or higher typically used on 4.2" and larger tags.
 3. An API key for the [openweathermap](https://openweathermap.org/api) API.
-
 
 ## Beta OWM firmware installation summary
 
@@ -83,8 +88,7 @@ To revert back to the standard OEPL release simply follow the same steps as [ins
 
 Sign up [here](https://openweathermap.org/api) to get an API key; it's free.
 
-The OpenWeatherMap (OWM) weather forecast content uses the "One Call" which is 
-only included in the "One Call by Call" subscription. 
+
 This separate subscription includes 1,000 calls/day for free and allows you to 
 pay only for the number of API calls made to this product.
 
