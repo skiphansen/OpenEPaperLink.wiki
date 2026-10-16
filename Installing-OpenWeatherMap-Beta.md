@@ -74,7 +74,7 @@ The OWM code is derived from Lmarzen's excellent [esp32-weather-epd](https://git
 
 <img alt="image" src="https://github.com/user-attachments/assets/3712ac87-085f-4de6-b5f9-30a0ee2a9d84" />
 
-### Step 6: After the AP reboots navigate to the configuration page and enter your OpenWeatherMap API key, the clock save.
+### Step 6: After the AP reboots navigate to the configuration page and enter your OpenWeatherMap API key, the click save.
 
 <img alt="image" src="https://github.com/user-attachments/assets/97f1eb86-10c9-473d-a783-3a145c6bb6ce" />
 
